@@ -49,7 +49,7 @@ const ProductViewer = () => {
         </div>
     </div>
   
-            <Canvas id='canvas' camera={{ position: [1, 12, 15], fov: 120, near: 0.01, far: 100}}>
+            <Canvas id='canvas' camera={{ position: [0, 2, 5], fov: 50, near: 0.1, far: 100}}>
                 <StudioLights/>
                 
               <ModelSwitcher scale={isMobile ? scale -0.03 : scale} isMobile={isMobile}/>

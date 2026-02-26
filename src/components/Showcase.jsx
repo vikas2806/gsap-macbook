@@ -24,8 +24,8 @@ const Showcase = () => {
     }
   })
   return (
-  <section id='showcase'>
-    <div className="media">
+  <section id='showcase '>
+    <div className="media ">
         <video src="/videos/game.mp4" loop muted autoPlay playsInline />
         <div className="mask">
             <img src="/mask-logo.svg"  />
@@ -46,7 +46,7 @@ const Showcase = () => {
                     .M4 powers
                   </span>
                 </p>
-                  <p>
+                  <p className="">
                     It drivers Apple Intelligence on iPad Pro, so you can try it 
                   </p>
                   <p>

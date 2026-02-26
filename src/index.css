@@ -186,7 +186,7 @@ body {
   }
 
   #showcase {
-    @apply relative;
+    @apply relative ;
 
     .media {
       @apply relative lg:overflow-hidden;
